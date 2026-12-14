@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1797257256 source:c:\users\asus\documents\cpp\tubes struktur data\multilinkedlist.cpp
+	<iostream>
+	"MultiLinkedList.h"
+
+1797257061 c:\users\asus\documents\cpp\tubes struktur data\multilinkedlist.h
+	"Mahasiswa.h"
+
+1797257012 c:\users\asus\documents\cpp\tubes struktur data\mahasiswa.h
+	<string>
+	"MataKuliah.h"
+
+1797256934 c:\users\asus\documents\cpp\tubes struktur data\matakuliah.h
+	<string>
+
+1797257921 source:c:\users\asus\documents\cpp\tubes struktur data\main.cpp
+	<iostream>
+	<string>
+	"MultiLinkedList.h"
+
